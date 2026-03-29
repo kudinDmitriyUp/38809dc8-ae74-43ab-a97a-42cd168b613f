@@ -178,7 +178,7 @@ export default function LandingPage() {
         {
           id: "p1",
           badge: "Active",
-          price: "$150/mo",
+          price: "$100/mo",
           subtitle: "Full access to all facilities.",
           features: [
             "Marina access",
@@ -194,7 +194,7 @@ export default function LandingPage() {
         {
           id: "p2",
           badge: "Social",
-          price: "$80/mo",
+          price: "$120/mo",
           subtitle: "For club social members.",
           features: [
             "Clubhouse access",
@@ -210,7 +210,7 @@ export default function LandingPage() {
         {
           id: "p3",
           badge: "Junior",
-          price: "$40/mo",
+          price: "$130/mo",
           subtitle: "Under 21 sailing programs.",
           features: [
             "Youth classes",
