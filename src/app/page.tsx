@@ -47,7 +47,7 @@ export default function LandingPage() {
       background={{
         variant: "gradient-bars"}}
       title="Experience Sailing in Mission Bay"
-      description="Join San Diego's premier yacht club. Whether you are a seasoned sailor or new to the water, Mission Bay Yacht Club offers community, events, and world-class facilities."
+      description="Unlock the ultimate San Diego lifestyle where golden sunsets meet world-class sailing. Join our community for exclusive access to premium marina facilities, curated events, and the serene beauty of the coast."
       buttons={[
         {
           text: "Become a Member",          href: "#membership"},
