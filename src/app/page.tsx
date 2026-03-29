@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "#events",
         },
       ]}
-      imageSrc="https://pixabay.com/get/gebed2152306a3cad3ebefbe3c6e87b34c7ec4a215876afaea371f9b26389ee72e213f9ddb90854706f2cdb4bd1d458f3457c3cc8bcc3a55ba1ec8bc7809879ed_1280.jpg"
+      imageSrc="https://pixabay.com/get/gebed2152306a3cad3ebefbe3c6e87b34c7ec4a215876afaea371f9b26389ee72e213f9ddb90854706f2cdb4bd1d458f3457c3cc8bcc3a55ba1ec8bc7809879ed_1280.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -136,7 +136,7 @@ export default function LandingPage() {
           description: "Situated in the heart of beautiful Mission Bay.",
         },
       ]}
-      imageSrc="https://pixabay.com/get/g05f902a0b6300c0b2fa76cfc88098e9a5b057b003c5e411038f841ace8091c4d95f0178235022f27b67cdaad418c2329061b29a842c3cdd0963d7ec3c3e7dabd_1280.jpg"
+      imageSrc="https://pixabay.com/get/g05f902a0b6300c0b2fa76cfc88098e9a5b057b003c5e411038f841ace8091c4d95f0178235022f27b67cdaad418c2329061b29a842c3cdd0963d7ec3c3e7dabd_1280.jpg?_wi=1"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -151,17 +151,17 @@ export default function LandingPage() {
         {
           title: "Private Marina",
           description: "Secure docking for members with easy bay access.",
-          imageSrc: "https://pixabay.com/get/g0824ad0326337a11e54ffa0bd9f9c07e1cea23a423ccf070a4fb0f5c40fe3b28e1f59aee4d5618953fee575135da092e5bd78b501fadc32e3bfff5cdbeabc4f7_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g0824ad0326337a11e54ffa0bd9f9c07e1cea23a423ccf070a4fb0f5c40fe3b28e1f59aee4d5618953fee575135da092e5bd78b501fadc32e3bfff5cdbeabc4f7_1280.jpg?_wi=1",
         },
         {
           title: "Clubhouse Dining",
           description: "Enjoy drinks and meals with panoramic bay views.",
-          imageSrc: "https://pixabay.com/get/g1f4d17e0e70d979da11869a4b51926e59218efa9dc567f7afa5a7e35e535458c5a90e5baab9ac514cf7319c3c6a166cfa549c1a9358a49c863ed103bf11aef9b_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g1f4d17e0e70d979da11869a4b51926e59218efa9dc567f7afa5a7e35e535458c5a90e5baab9ac514cf7319c3c6a166cfa549c1a9358a49c863ed103bf11aef9b_1280.jpg?_wi=1",
         },
         {
           title: "Youth Sailing",
           description: "Comprehensive training programs for the next generation.",
-          imageSrc: "https://pixabay.com/get/gac320bef90b4293efabb30434fac95b421dcb0043575d371eddfe14ae87af050f82d5078b5d25b019116d868f67b12df50c7087b38e0cc24a27956b223f513e1_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gac320bef90b4293efabb30434fac95b421dcb0043575d371eddfe14ae87af050f82d5078b5d25b019116d868f67b12df50c7087b38e0cc24a27956b223f513e1_1280.jpg?_wi=1",
         },
       ]}
       title="World-Class Facilities"
@@ -242,7 +242,7 @@ export default function LandingPage() {
           quote: "The best sailing community in San Diego!",
           tag: "Active",
           avatarSrc: "https://pixabay.com/get/g87985b67b3bd9a720cacc8bd89b960262acfb7bc4211ee53fa5fe77b1578e919376cbf95509d1d6519ed17c84464205427b3c66313ea5d9c8986adffcea2ed3c_1280.jpg",
-          imageSrc: "https://pixabay.com/get/gebed2152306a3cad3ebefbe3c6e87b34c7ec4a215876afaea371f9b26389ee72e213f9ddb90854706f2cdb4bd1d458f3457c3cc8bcc3a55ba1ec8bc7809879ed_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gebed2152306a3cad3ebefbe3c6e87b34c7ec4a215876afaea371f9b26389ee72e213f9ddb90854706f2cdb4bd1d458f3457c3cc8bcc3a55ba1ec8bc7809879ed_1280.jpg?_wi=2",
           imageAlt: "luxury sailing yacht ocean",
         },
         {
@@ -253,7 +253,7 @@ export default function LandingPage() {
           quote: "I love the weekly social events and sunsets.",
           tag: "Social",
           avatarSrc: "https://pixabay.com/get/gd8232aad816c2de98cd18b12ba82b5b5c5fe5275803293acfc3da05f54f0c77f7f215a156ee731c710d51e6e56bfd2e463db21f6d7b9537b6bb5283c66684863_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g05f902a0b6300c0b2fa76cfc88098e9a5b057b003c5e411038f841ace8091c4d95f0178235022f27b67cdaad418c2329061b29a842c3cdd0963d7ec3c3e7dabd_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g05f902a0b6300c0b2fa76cfc88098e9a5b057b003c5e411038f841ace8091c4d95f0178235022f27b67cdaad418c2329061b29a842c3cdd0963d7ec3c3e7dabd_1280.jpg?_wi=2",
           imageAlt: "yacht club clubhouse interior",
         },
         {
@@ -264,7 +264,7 @@ export default function LandingPage() {
           quote: "Great programs for my kids to learn.",
           tag: "Active",
           avatarSrc: "https://pixabay.com/get/g770dc907ef4d35bd43727912b33385fa817bfa901820d39eefd50d931ab897bdb97ce4f9a53dda9d182025596795f33b541e11cbd40f3630876a3ba3b053d3b8_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g0824ad0326337a11e54ffa0bd9f9c07e1cea23a423ccf070a4fb0f5c40fe3b28e1f59aee4d5618953fee575135da092e5bd78b501fadc32e3bfff5cdbeabc4f7_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g0824ad0326337a11e54ffa0bd9f9c07e1cea23a423ccf070a4fb0f5c40fe3b28e1f59aee4d5618953fee575135da092e5bd78b501fadc32e3bfff5cdbeabc4f7_1280.jpg?_wi=2",
           imageAlt: "yacht club private marina",
         },
         {
@@ -275,7 +275,7 @@ export default function LandingPage() {
           quote: "Wonderful staff and facility maintenance.",
           tag: "Active",
           avatarSrc: "https://pixabay.com/get/g824538c6c090ea423919e07444db4585d650404aa77fd34941bcb0d7cb03912680e6149c3ae8e8eb6af93ca5693ee525bf588fdbff887437d4596d782d011eba_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g1f4d17e0e70d979da11869a4b51926e59218efa9dc567f7afa5a7e35e535458c5a90e5baab9ac514cf7319c3c6a166cfa549c1a9358a49c863ed103bf11aef9b_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g1f4d17e0e70d979da11869a4b51926e59218efa9dc567f7afa5a7e35e535458c5a90e5baab9ac514cf7319c3c6a166cfa549c1a9358a49c863ed103bf11aef9b_1280.jpg?_wi=2",
           imageAlt: "yacht club dining room",
         },
         {
@@ -286,7 +286,7 @@ export default function LandingPage() {
           quote: "Unbeatable location and great atmosphere.",
           tag: "Active",
           avatarSrc: "https://pixabay.com/get/g87985b67b3bd9a720cacc8bd89b960262acfb7bc4211ee53fa5fe77b1578e919376cbf95509d1d6519ed17c84464205427b3c66313ea5d9c8986adffcea2ed3c_1280.jpg",
-          imageSrc: "https://pixabay.com/get/gac320bef90b4293efabb30434fac95b421dcb0043575d371eddfe14ae87af050f82d5078b5d25b019116d868f67b12df50c7087b38e0cc24a27956b223f513e1_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gac320bef90b4293efabb30434fac95b421dcb0043575d371eddfe14ae87af050f82d5078b5d25b019116d868f67b12df50c7087b38e0cc24a27956b223f513e1_1280.jpg?_wi=2",
           imageAlt: "yacht club sailing school",
         },
       ]}
