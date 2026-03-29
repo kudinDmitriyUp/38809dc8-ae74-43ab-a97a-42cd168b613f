@@ -46,7 +46,7 @@ export default function LandingPage() {
       <HeroBillboard
       background={{
         variant: "gradient-bars"}}
-      title="Experience Sailing in Mission Bay"
+      title="Experience Sailing in San Diego"
       description="Unlock the ultimate San Diego lifestyle where golden sunsets meet world-class sailing. Join our community for exclusive access to premium marina facilities, curated events, and the serene beauty of the coast."
       buttons={[
         {
