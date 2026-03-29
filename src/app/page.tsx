@@ -46,8 +46,8 @@ export default function LandingPage() {
       <HeroBillboard
       background={{
         variant: "gradient-bars"}}
-      title="Expddderience Sailing in San Diego"
-      description="Unlock the ultimate San Diego lifestyle where golden sunsets meet world-class sailing. Join our community for exclusive access to premium marina facilities, curated events, and the serene beauty of the coast."
+      title="Experience Sailing in San Diego"
+      description="Embrace the true San Diego lifestyle, where every day ends with a golden sunset over the water. Join our vibrant community for more than just sailing—enjoy exclusive events, premium facilities, and the unparalleled serenity of the coast."
       buttons={[
         {
           text: "Become a Member",          href: "#membership"},
