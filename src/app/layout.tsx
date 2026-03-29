@@ -9,6 +9,7 @@ import { Nunito_Sans } from "next/font/google";
 import { Manrope } from "next/font/google";
 import { DM_Sans } from "next/font/google";
 import { Libre_Baskerville } from "next/font/google";
+import { Raleway } from "next/font/google";
 
 
 
@@ -25,8 +26,9 @@ export const metadata: Metadata = {
 
 
 
-const nunitoSans = Nunito_Sans({
-  variable: "--font-nunito-sans",
+
+const raleway = Raleway({
+  variable: "--font-raleway",
   subsets: ["latin"],
 });
 
@@ -38,7 +40,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${nunitoSans.variable} antialiased`}>
+        <body className={`${raleway.variable} antialiased`}>
           
           {children}
           <script
